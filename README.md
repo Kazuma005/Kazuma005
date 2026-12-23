@@ -62,16 +62,15 @@ Languages, Frameworks & BI Tooling <p> <img src="https://img.shields.io/badge/Py
 - **B.Tech in Data Science & AI**: IIIT Naya Raipur *(July 2025, GPA: 8.54)*
 - **Certifications**: NPTEL (Natural Language Processing) · NPTEL (Google Cloud Programming)
 
-<!-- Uncomment after pushing your repos and building initial commits
+<!-- Uncomment after pushing your repos and building initial commits -->
 <hr/>
 
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="[https://github-stats-extended.vercel.app/api?username=Kazuma005&show_icons=true&hide_border=true&theme=tokyonight](https://github-stats-extended.vercel.app/api?username=Kazuma005&show_icons=true&hide_border=true&theme=tokyonight)" alt="GitHub Stats" />
-  <img height="165" src="[https://github-stats-extended.vercel.app/api/top-langs?username=Kazuma005&layout=compact&langs_count=6&hide_border=true&theme=tokyonight](https://github-stats-extended.vercel.app/api/top-langs?username=Kazuma005&layout=compact&langs_count=6&hide_border=true&theme=tokyonight)" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Kazuma005&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=Kazuma005&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="[https://streak-stats.demolab.com?user=Kazuma005&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Kazuma005&theme=tokyonight&hide_border=true)" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Kazuma005&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
--->
