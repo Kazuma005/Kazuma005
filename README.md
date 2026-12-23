@@ -57,10 +57,10 @@ Languages, Frameworks & BI Tooling <p> <img src="https://img.shields.io/badge/Py
 
 ### Education, Role & Certifications
 
-- **Research & Teaching Assistant** — ABV-IIITM Gwalior *(Aug 2025 – Present, Supervisor: Dr. Pragya Swami)*: Agentic AI for rural development + teaching assistantship.
-- **M.Tech in Autonomous Systems & Machine Intelligence** — ABV-IIITM Gwalior *(Expected July 2027, GPA: 9.05)*
-- **B.Tech in Data Science & AI** — IIIT Naya Raipur *(July 2025, GPA: 8.54)*
-- **Certifications** — NPTEL (Natural Language Processing) · NPTEL (Google Cloud Programming)
+- **Research & Teaching Assistant**: ABV-IIITM Gwalior *(Aug 2025 – Present, Supervisor: Dr. Pragya Swami)*: Agentic AI for rural development + teaching assistantship.
+- **M.Tech in Autonomous Systems & Machine Intelligence**: ABV-IIITM Gwalior *(Expected July 2027, GPA: 9.05)*
+- **B.Tech in Data Science & AI**: IIIT Naya Raipur *(July 2025, GPA: 8.54)*
+- **Certifications**: NPTEL (Natural Language Processing) · NPTEL (Google Cloud Programming)
 
 <!-- Uncomment after pushing your repos and building initial commits
 <hr/>
